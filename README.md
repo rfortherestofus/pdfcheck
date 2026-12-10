@@ -8,10 +8,6 @@
 
 `{pdfcheck}` is an R package that aims to make checking the accessibility of PDF files as easy as possible. It relies on [verapdf](https://github.com/veraPDF/veraPDF-library) (which does all the hard work in the background) and uses it to provide detailed reports on issues found in your PDF files. PDF accessibility ensures that everyone, including people with disabilities, can access and understand the content of a PDF.
 
-## Get an Accessibility Report by Uploading a PDF
-
-If you prefer to upload a PDF to get an accessibility report, please visit [the upload PDF page](articles/pdfcheck.html).
-
 ## Installation
 
 ```r
