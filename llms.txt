@@ -12,12 +12,6 @@ on issues found in your PDF files. PDF accessibility ensures that
 everyone, including people with disabilities, can access and understand
 the content of a PDF.
 
-## Get an Accessibility Report by Uploading a PDF
-
-If you prefer to upload a PDF to get an accessibility report, please
-visit [the upload PDF
-page](https://rfortherestofus.github.io/pdfcheck/articles/pdfcheck.md).
-
 ## Installation
 
 ``` r
@@ -154,11 +148,6 @@ of verapdf is subject to the MPL-2.0 license. See
   : Call verapdf CLI
 
 # Articles
-
-### How to Use {pdfcheck} Without Using R
-
-- [Upload
-  PDF](https://rfortherestofus.github.io/pdfcheck/articles/pdfcheck.md):
 
 ### General Accessibility Guides
 
